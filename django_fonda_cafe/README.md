@@ -32,4 +32,6 @@ python manage.py runserver
 - `python manage.py collectstatic --noinput`
 - `python manage.py migrate`
 
-MIT © 2025
+## Video
+- [
+](https://drive.google.com/file/d/1NFo08gPIORxXMyGiUaBPKVgUbmzoOREp/view?usp=sharing)
