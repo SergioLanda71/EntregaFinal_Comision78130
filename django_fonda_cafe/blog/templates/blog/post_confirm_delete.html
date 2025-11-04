@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Eliminar{% endblock %}
+{% block content %}
+  <h2>Confirmar eliminación</h2>
+  <p>¿Deseás eliminar "{{ object }}"?</p>
+  <form method="post">
+    {% csrf_token %}
+    <a class="btn btn-secondary" href="{% url 'blog:detail' object.slug %}">Cancelar</a>
+    <button class="btn btn-danger">Eliminar</button>
+  </form>
+{% endblock %}

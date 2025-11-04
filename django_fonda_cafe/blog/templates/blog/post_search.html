@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Buscar{% endblock %}
+{% block content %}
+  <h2>Resultados de "{{ q }}"</h2>
+  {% if results %}
+    <ul class="list-group">
+      {% for post in results %}
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <span>{{ post.title }} — {{ post.summary|truncatechars:80 }}</span>
+          <a class="btn btn-sm btn-outline-primary" href="{% url 'blog:detail' post.slug %}">Ver</a>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <div class="alert alert-info">No se encontraron resultados.</div>
+  {% endif %}
+{% endblock %}

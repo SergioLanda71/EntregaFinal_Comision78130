@@ -1,0 +1,65 @@
+:root{
+  --brand:#cb151a;
+  --brand-ink:#ffffff;
+}
+.bg-brand{background:var(--brand);}
+.navbar{background:#d7d1d1 !important;}
+a{ text-decoration:none }
+body{padding-top:0}
+.navbar-dark .navbar-nav .nav-link {
+  color: #0f0e0e !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: var(--brand) !important; /* turquesa al pasar el mouse */
+}
+
+.navbar-dark .navbar-brand {
+  color: #141313 !important;
+}
+/* ---- Bloque principal (home hero) ---- */
+.bg-brand {
+  background: var(--brand);
+  color: #fff; /* ← texto blanco */
+}
+
+/* Para reforzar títulos y enlaces dentro del bloque */
+.bg-brand h1,
+.bg-brand h2,
+.bg-brand h3,
+.bg-brand p,
+.bg-brand a,
+.bg-brand .btn {
+  color: #fff !important;
+}
+
+/* Botones negros dentro del bloque */
+.bg-brand .btn-dark {
+  background-color: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+.bg-brand .btn-outline-dark {
+  color: #fff;
+  border-color: #fff;
+}
+
+.bg-brand .btn-outline-dark:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* --- Botones principales (login / signup) --- */
+.btn-primary {
+  background-color: #c62828 !important;  /* rojo Fonda Café */
+  border-color: #c62828 !important;
+  color: #fff !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #a91f1f !important;  /* tono más oscuro al pasar el mouse */
+  border-color: #a91f1f !important;
+  color: #fff !important;
+}

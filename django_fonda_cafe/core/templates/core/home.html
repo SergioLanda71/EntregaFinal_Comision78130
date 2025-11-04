@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Fonda Café{% endblock %}
+{% block content %}
+<div class="p-4 bg-brand rounded-3 shadow-sm">
+  <div class="row align-items-center g-3">
+    <div class="col-md-8">
+      <h1 class="display-6 mb-2">Fonda Café — Especialidad, cultura y barrio</h1>
+      <p class="lead mb-3">Café de especialidad, pelis y libros, agenda local y una comunidad que crece taza a taza.</p>
+      <div class="d-flex gap-2">
+        <a class="btn btn-dark" href="{% url 'blog:list' %}">Ver Novedades</a>
+        {% if user.is_authenticated %}
+          <a class="btn btn-outline-dark" href="{% url 'accounts:profile' %}">Mi Perfil</a>
+        {% else %}
+          <a class="btn btn-outline-dark" href="{% url 'accounts:signup' %}">Unirme</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+<div class="row mt-4 g-3">
+  <div class="col-md-4">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">Cultura del café</h5>
+        <p class="card-text">Origen, molienda, métodos, recetas y maridajes. Aprendé mientras disfrutás.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">Cine + Libros</h5>
+        <p class="card-text">Proyecciones y biblioteca viva para encontrarnos, conversar y descubrir.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">Comunidad</h5>
+        <p class="card-text">Promos, efemérides, eventos y un club que premia ser parte.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
